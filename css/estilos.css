@@ -1,0 +1,423 @@
+:root {
+  --choco: #5A3A2E;
+  --choco-osc: #3B2420;
+  --rosa: #F4B6C2;
+  --rosa-claro: #FBDDE3;
+  --turquesa: #7ACFCB;
+  --crema: #FFF7E9;
+  --f-titulo: "Lobster", cursive;
+  --f-texto: "Lobster", cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--f-texto);
+  font-size: 1rem;
+  background-color: var(--crema);
+  color: var(--choco);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 220px;
+  height: auto;
+  object-fit: cover;
+}
+
+main img,
+section img,
+article img {
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  flex-shrink: 0;
+}
+
+h2, h3 {
+  font-family: var(--f-titulo);
+  font-weight: 400;
+}
+
+h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+  margin-bottom: 16px;
+}
+
+.topbar {
+  background-color: var(--rosa-claro);
+  border-bottom: 3px solid var(--rosa);
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--choco);
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--choco-osc);
+  background-color: var(--crema);
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--rosa);
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  background-color: var(--turquesa);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--rosa);
+  color: var(--choco);
+  text-decoration: none;
+}
+
+.icon-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.icon-btn:hover {
+  background-color: var(--turquesa);
+}
+
+.portada {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.portada-foto {
+  width: 100%;
+  max-height: 240px;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 3px solid var(--rosa);
+}
+
+.portada-foto img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  max-height: 240px;
+  object-fit: cover;
+}
+
+.portada-info {
+  background-color: var(--rosa-claro);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.frase {
+  font-size: 1.3rem;
+  color: var(--choco-osc);
+  margin-bottom: 8px;
+}
+
+.subtexto {
+  font-size: 0.98rem;
+  margin-bottom: 14px;
+}
+
+.boton {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--turquesa);
+  color: var(--choco-osc);
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid var(--choco);
+  font-size: 0.95rem;
+}
+
+.boton:hover {
+  background-color: var(--rosa);
+}
+
+.menu {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 18px;
+}
+
+.menu h2 {
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid var(--rosa);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card-body h3 {
+  font-size: 1.15rem;
+  color: var(--choco-osc);
+}
+
+.card-body p {
+  font-size: 0.92rem;
+}
+
+.precio {
+  margin-top: 4px;
+  font-size: 1rem;
+  color: var(--choco-osc);
+  background-color: var(--rosa-claro);
+  padding: 3px 9px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+.promos {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 18px;
+}
+
+.promos h2 {
+  text-align: center;
+}
+
+.promo-lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.promo-card {
+  background-color: var(--rosa-claro);
+  border: 2px dashed var(--choco);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.promo-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.promo-card p {
+  font-size: 0.95rem;
+}
+
+.etiqueta {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: var(--turquesa);
+  color: var(--choco-osc);
+  padding: 3px 9px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.about-band {
+  background-color: var(--rosa-claro);
+  margin-top: 32px;
+  padding: 28px 18px;
+}
+
+.about {
+  max-width: 920px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.about img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.about p {
+  font-size: 0.98rem;
+  margin-bottom: 8px;
+}
+
+.contacto {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 18px;
+}
+
+.contacto h2 {
+  text-align: center;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.contacto-caja {
+  background-color: #ffffff;
+  border: 2px solid var(--rosa);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.contacto-caja h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.contacto-caja p {
+  font-size: 0.92rem;
+  margin-bottom: 5px;
+}
+
+.contacto-caja a {
+  color: var(--choco-osc);
+}
+
+footer {
+  background-color: var(--choco);
+  color: var(--crema);
+  text-align: center;
+  padding: 16px;
+  margin-top: 28px;
+  font-size: 0.92rem;
+}
+
+footer p {
+  margin-bottom: 4px;
+}
+
+footer a {
+  color: var(--rosa-claro);
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px 12px;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .portada {
+    grid-template-columns: 1fr;
+    margin: 16px auto;
+  }
+
+  .portada-foto,
+  .portada-foto img {
+    height: 170px;
+  }
+
+  .gallery,
+  .promo-lista,
+  .contacto-grid,
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about {
+    text-align: center;
+  }
+
+  .about img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+}
